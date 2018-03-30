@@ -1,6 +1,8 @@
 # AdZodiac iOS SDK
 
-### [快速入門](./)
+### [首頁](./)
+
+### [快速入門](./GettingStarted)
 
 ### 使用AdZodiac應用程式介面
 
