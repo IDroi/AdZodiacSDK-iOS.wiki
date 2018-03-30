@@ -9,7 +9,7 @@
 * [靜態原生廣告](./Native Ad)
 * [靜態原生廣告（配合TableView）](./Native Ad Table View)
 * [橫幅廣告](./Banner Ad)
-* [過場全螢幕廣告](./過場全螢幕廣告)
+* [過場全螢幕廣告](./Interstitial Ad)
 
 ### 其他
 
