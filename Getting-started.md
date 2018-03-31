@@ -32,9 +32,11 @@ end
 
 If you are using Xcode, open project settings by clicking on your project in the project navigator, and click `Info` tag. Modify the fields in `Custom iOS Target Properties`.
 
-- Add `App Transport Security Settings/Allow Arbitary Loads` to `Info.plist` and set the value to `YES`.
+- Add `App Transport Security Settings/Allow Arbitary Loads` and set the value to `YES`.
 
-- Add `DROI_APP_ID` to `Info.plist` and set the value to `hlqvmbzhC6LuapuYJPwEVziIUxMql1MAlQDblHgI`.
+Since AdZodiac SDK uses [DroiCoreSDK](https://github.com/DroiBaaS/DroiBaaS-Core-iOS), `DROI_APP_ID` must be provided.
+
+- Add `DROI_APP_ID` and set the value to your Droi app ID if you are also using DroiCoreSDK. If you aren't, set it to `hlqvmbzhC6LuapuYJPwEVziIUxMql1MAlQDblHgI`.
 
 ## Initialize AdZodiac SDK[](#initialize-adzodiac-sdk)
 
