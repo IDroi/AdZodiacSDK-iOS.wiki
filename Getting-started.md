@@ -61,7 +61,7 @@ If you are using Xcode, you can find your bundle identifier in the project setti
 
 You have incoporated AdZodiac SDK into your app. Now you can move on earning your revenue by displaying ads with our provided APIs.
 
-* [Banner ad](./Banner%20Ad)  
-* [Interstitial ad](./Interstitial%20Ad)
 * [Native ad (single)](./Native%20ad%20%28single%29)
 * [Native ad (table view)](./Native%20ad%20%28table%20view%29)
+* [Banner ad](./Banner%20Ad)  
+* [Interstitial ad](./Interstitial%20Ad)
