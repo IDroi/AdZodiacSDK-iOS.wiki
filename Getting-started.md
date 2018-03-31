@@ -1,4 +1,4 @@
-# Quick start
+# Getting started
 
 This guide will help you incorporate AdZodiac into your iOS app. The steps are as below:
 
